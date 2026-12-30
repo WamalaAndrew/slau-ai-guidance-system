@@ -262,7 +262,7 @@ const requireAcademicStaff = async (
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
 
   // Multimodal transcript extraction allows larger base64 image/PDF payloads cleanly scoped to this route
   app.post('/api/transcript/extract', express.json({ limit: '8mb' }), async (req, res) => {
