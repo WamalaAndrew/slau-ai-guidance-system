@@ -1,0 +1,27 @@
+AI-Based Career Guidance System for Proper Work Placements of University Students
+Project quick-reference • Case study: St. Lawrence University, Kampala, Uganda • Nsamba Mulushid • Study period: Jan–Apr 2026
+OBJECTIVES
+• General: Design and develop an AI-based career guidance system giving personalised, data-driven career recommendations for proper work placements.
+• Specific: (1) Investigate career guidance and work placement challenges; (2) build an AI model matching student profiles (academic performance, interests, skills, RIASEC personality) to career paths and placements in Uganda’s labour market; (3) evaluate performance, accuracy and usability.
+SYSTEM INPUTS AND OUTPUTS
+• Inputs (independent): academic performance (CGPA, grades), skills self-assessment, personal interests, extracurricular activities, career aspirations.
+• Processing (intervening): data cleaning and processing, ANN pattern recognition, collaborative filtering, hybrid recommendation engine, NLP chatbot query module.
+• Outputs (dependent): personalised career path matches, work placement recommendations, internship and placement links, skill-gap identification, NLP chatbot career Q&A.
+ARCHITECTURE (THREE-TIER CLIENT-SERVER)
+• Front-end: responsive, low-bandwidth web UI (React.js, HTML5, CSS3).  
+• Back-end API: Python RESTful API (Flask or Django) – business logic, authentication, AI engine communication.
+• Data layer: MySQL or PostgreSQL – student profiles, career datasets, recommendations; must comply with Uganda’s Data Protection and Privacy Act (2019).
+• AI engine: ML module running the recommendation algorithms and returning placement suggestions.
+AI / ML TECHNIQUES
+• Content-based filtering (profile–placement similarity) • Collaborative filtering (similar students’ outcomes) • KNN (career clusters; 85–92% accuracy in the literature) • SVM (multi-class career path classification) • NLP chatbot • ANN (pattern recognition).
+TOOLS AND TECHNOLOGIES
+ProgrammingPython 3.11+ML librariesScikit-learn, TensorFlow, NLTKWeb frameworkFlask / DjangoNLP libraryHugging Face TransformersFront-endReact.js, HTML5, CSS3Version controlGit / GitHubDatabaseMySQL / PostgreSQLData collectionGoogle Forms / KoboToolboxDeploymentHeroku / AWS / RenderIDEVS Code / PyCharmDATA TO COLLECT AND SAMPLE
+• Population / sample: about 5,000 undergraduates at the university; sample of 370 (Krejcie & Morgan, 95% confidence), stratified random across faculties and year groups.
+• Questionnaires (Google Forms): 370 students – academic performance, career interests, skills, career guidance experience (Appendix A).
+• Interviews: 10 career counsellors and 5 academic staff (purposive) – guidance practices and gaps.
+• Documents and secondary data: academic transcripts, programme curricula, Uganda labour market reports; UBOS (2024) and MoES (2023) graduate employment datasets to train the model.
+DEVELOPMENT PLAN (AGILE, MIXED-METHODS, 4 MONTHS)
+• Phase 1 Requirements analysis (surveys, interviews, literature) ? Phase 2 System design (architecture, database schema, UI/UX wireframes, AI model) ? Phase 3 Implementation (front-end, API, database, AI engine) ? Phase 4 Testing and validation (unit, integration, UAT; confusion-matrix accuracy) ? Phase 5 Deployment on a web server and pilot with selected students.
+ETHICS AND CONSTRAINTS TO PLAN FOR
+• Ethics: honesty and integrity, accountability, respect for others, professional responsibility; protect student data and confidentiality.
+• Limitations: limited student access to smartphones/computers and internet; limited career data; privacy concerns and reluctance to share personal data; intermittent connectivity during testing.

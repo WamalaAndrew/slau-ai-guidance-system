@@ -1,0 +1,6 @@
+{
+  "name": "SLAU AI Career Guidance System",
+  "description": "AI-Based Career Guidance System for Proper Work Placements of University Students at St. Lawrence University, Kampala, Uganda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
